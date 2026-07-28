@@ -206,7 +206,7 @@ const campingHaller: CampsiteConfig = {
       text: "Ab der ersten Nacht gratis auf alle offenen Bergbahnen in Oberstdorf und im Kleinwalsertal.",
     },
     categories: [
-      { id: "stellplatz", label: "Stellplatz (2 Pers.)", perNight: 47, perExtraGuest: 15.70 },
+      { id: "stellplatz", label: "Stellplatz (2 Pers.)", perNight: 47.40, perExtraGuest: 15.70 },
     ],
   },
 
